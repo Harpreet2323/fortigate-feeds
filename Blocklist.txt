@@ -1,0 +1,4 @@
+malicious-domain-one.com
+bad-website-example.net
+aa67243f746e5d76f68ec809355ec234
+a57983cb39e25ab80d7d3dc05695dd0ee0e49766
